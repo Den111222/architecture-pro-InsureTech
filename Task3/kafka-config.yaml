@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kafka-config
+data:
+  bootstrap-servers: "kafka-broker1:9092,kafka-broker2:9092,kafka-broker3:9092"
+  product-updates-topic: "product-updates"
+  policy-events-topic: "policy-events"
+  tariff-changes-topic: "tariff-changes"
+  consumer-group-core: "core-app-group"
+  consumer-group-settlement: "settlement-group"
+  auto-offset-reset: "earliest"
+  enable-auto-commit: "false"
+  max-poll-records: "500"
+  session-timeout-ms: "30000"
+  heartbeat-interval-ms: "3000"
+  max-poll-interval-ms: "300000"

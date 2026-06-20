@@ -1,0 +1,2 @@
+NAME                      REFERENCE                 TARGETS           MINPODS   MAXPODS   REPLICAS   AGE
+scaletestapp-hpa-memory   Deployment/scaletestapp   memory: 49%/70%   1         10        2          176m
