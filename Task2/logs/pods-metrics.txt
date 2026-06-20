@@ -1,0 +1,3 @@
+NAME                            CPU(cores)   MEMORY(bytes)   
+scaletestapp-7f68b46565-98g9j   1m           38Mi            
+scaletestapp-7f68b46565-qb6q5   1m           10Mi            
